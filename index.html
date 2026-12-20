@@ -119,6 +119,26 @@ figure:hover img{transform:scale(1.03)}
 #top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:6}
 #top.on{opacity:1;pointer-events:auto}
 @media(prefers-reduced-motion:reduce){.track{flex-wrap:wrap;width:auto;justify-content:center;gap:8px 0}.track [aria-hidden]{display:none}.marquee{-webkit-mask-image:none;mask-image:none}}
+/* one color per project */
+#projects .grid article:nth-of-type(1){--a:#f472b6;--b:#a78bfa}
+#projects .grid article:nth-of-type(2){--a:#5eead4;--b:#38bdf8}
+#projects .grid article:nth-of-type(3){--a:#fbbf24;--b:#fb923c}
+#projects .grid article:nth-of-type(4){--a:#4ade80;--b:#a3e635}
+#projects .grid article:nth-of-type(5){--a:#60a5fa;--b:#818cf8}
+#projects .grid article:nth-of-type(6){--a:#fb7185;--b:#fdba74}
+#projects .grid article:nth-of-type(7){--a:#c084fc;--b:#e879f9}
+#projects .grid article:nth-of-type(8){--a:#22d3ee;--b:#60a5fa}
+:root[data-theme=light] #projects .grid article:nth-of-type(1){--a:#be185d;--b:#6d28d9}
+:root[data-theme=light] #projects .grid article:nth-of-type(2){--a:#0f766e;--b:#0369a1}
+:root[data-theme=light] #projects .grid article:nth-of-type(3){--a:#b45309;--b:#c2410c}
+:root[data-theme=light] #projects .grid article:nth-of-type(4){--a:#15803d;--b:#4d7c0f}
+:root[data-theme=light] #projects .grid article:nth-of-type(5){--a:#1d4ed8;--b:#4338ca}
+:root[data-theme=light] #projects .grid article:nth-of-type(6){--a:#be123c;--b:#c2410c}
+:root[data-theme=light] #projects .grid article:nth-of-type(7){--a:#7e22ce;--b:#a21caf}
+:root[data-theme=light] #projects .grid article:nth-of-type(8){--a:#0e7490;--b:#1d4ed8}
+#projects .card{background:linear-gradient(160deg,color-mix(in srgb,var(--a) 17%,transparent),color-mix(in srgb,var(--b) 6%,transparent) 55%,transparent),var(--card);border-color:color-mix(in srgb,var(--a) 45%,var(--line));border-top:4px solid var(--a)}
+#projects .card:hover{border-color:var(--a);box-shadow:0 14px 40px color-mix(in srgb,var(--a) 22%,transparent)}
+#projects .card::after{background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),color-mix(in srgb,var(--a) 16%,transparent),transparent 60%)}
 </style>
 </head>
 <body>
